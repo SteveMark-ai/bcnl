@@ -1,0 +1,47 @@
+/* 1️⃣ IMPORTS FIRST */
+@import url("https://use.typekit.net/okc7wli.css");
+
+/* 2️⃣ THEN TAILWIND */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3️⃣ CUSTOM CLASSES LAST */
+.font-cooper {
+  font-family: "cooper-black-std", serif;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slideDown {
+  animation: slideDown 150ms ease-out;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-33.333%);
+  }
+}
+
+.animate-marquee {
+  display: inline-flex;
+  will-change: transform;
+  animation: marquee 18s linear infinite;
+}
+
+/* ✅ pause on hover (optional) */
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
